@@ -7,13 +7,13 @@ The LJM Python Library found [here](http://labjack.com/support/ljm/examples/pyth
 ## Project Supervision
 The Starburst LabJack Python Wrapper project is supervised under:
 
-James Lamb
+**James Lamb**
 
-Anthony Readhead
+**Anthony Readhead**
 
-Jackie Villadsen
+**Jackie Villadsen**
 
-Ryan Monroe
+**Ryan Monroe**
 
 ## LabJack Pin References
 The pin-outs of the LabJacks is documented [here](https://www.ovro.caltech.edu/ovro-technical/projects/eovsa-starburst/starburst/downconverter/labjack-monitor-and-control/Signal%20mapping%20and%20calibration.xlsx). The daughter board associated with the LabJack is also documented [here](https://www.ovro.caltech.edu/ovro-technical/projects/eovsa-starburst/starburst/downconverter/labjack-monitor-and-control/pcb/JWL-0067%20LabJack%20interface%20board.pdf). 
