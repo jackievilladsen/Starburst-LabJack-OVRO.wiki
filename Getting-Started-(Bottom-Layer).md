@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Introduction to the Architecture
 The first layer of abstraction, sblj.py, aims to turn turn LabJacks into objects which can then be manipulated in code. The architecture starts by defining a generic LabJack object using the LJM library. Upon this generic model, we branch off to specialized LabJack modules to accommodate the needs of the OVRO antennas and down-converters. In order to effectively detect and report errors, architecturally specialized errors are defined in the architecture. In attempt to keep the constants referenced, a constants file may be provided as necessary.
 
