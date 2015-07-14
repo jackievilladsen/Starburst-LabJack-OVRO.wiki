@@ -14,3 +14,8 @@ The first layer of abstraction, sblj.py, aims to turn turn LabJacks into objects
 **LONoiseLJ**: Custom object that represents a LO/Noise Source LabJack control unit used in the Starburst project.
 
 **AntennaLJ**: Custom object that represents a Antenna LabJack control unit used in the Starburst project.
+
+## Instantiating and Connecting to LabJacks
+In order to instantiate a LabJack module object, the following parameters must be given:
+1. Identifier: a serial number, IP address, or a name (naming will be described further in detail under Naming).
+2. Connection Type: a string representation of how the LabJack is connected to server/computer.
