@@ -44,4 +44,4 @@ Example:
     lj = sblj.AntennaLJ("ANY")
     lj.setLJName("AntennaA")
 
-**Important**: Note that LabJack names can only contain up to 49 characters and cannot contain periods. If `name` does not satisfy these two requirements, a TypeError will be raised. Also, after calling the methods, the LabJack MUST be physically reset before the name takes effect.
+**Important**: Note that LabJack names can only contain up to 49 characters and cannot contain periods. If `name` does not satisfy these two requirements, a TypeError will be raised. Also, after calling the methods, the LabJack MUST be physically reset before the name change takes effect.
