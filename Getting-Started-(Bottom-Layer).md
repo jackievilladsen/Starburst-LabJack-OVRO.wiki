@@ -16,6 +16,32 @@ The first layer of abstraction, sblj.py, aims to turn turn LabJacks into objects
 **AntennaLJ**: Custom object that represents a Antenna LabJack control unit used in the Starburst project.
 
 ## Instantiating and Connecting to LabJacks
-In order to instantiate a LabJack module object, the following parameters must be given:
-1. Identifier: a serial number, IP address, or a name (naming will be described further in detail under Naming).
-2. Connection Type: a string representation of how the LabJack is connected to server/computer.
+In order to instantiate a LabJack module object, the following parameters must be given (the connection type is by default "ETHERNET" and device type "T7"):
+
+1. Identifier: a string of a serial number, IP address, or a name (naming will be described further in detail under Naming). Use "ANY" to connect to any possible LabJack device given. 
+
+2. Connection Type: a string representation of how the LabJack is connected to server/computer. Valid examples include "USB", "ETHERNET", and "TCP". 
+
+3. Device Type: a string representation of the LabJack type. For the Starburst project, we are working with "T7" LabJacks.
+
+Example code to instantiate LabJacks:
+
+    import sblj    
+    lj1 = sblj.StarburstLJ("470011557", "USB", "T7")
+    lj2 = sblj.LONoiseLJ("470011557", "ETHERNET")
+    lj3 = sblj.AntennaLJ("AntennaA")
+
+When finished with connection to LabJacks, disconnect from them by calling the `disconnect()` function as such:
+
+    lj3.disconnect()
+
+## Naming LabJacks
+It is possible to name LabJacks so that identifying them will be easier. An initial connection, however, is required to set up the name of each device. Using "ANY" as an identifier with one LabJack at a time can be used to achieve an initial connection. Once connected, change the name of each LabJack by calling the `setLJName(name)` method where `name` is the new designated name. 
+
+Example:
+
+    import sblj
+    lj = sblj.AntennaLJ("ANY")
+    lj.setLJName("AntennaA")
+
+**Important**: Note that LabJack names can only contain up to 49 characters and cannot contain periods. If `name` does not satisfy these two requirements, a TypeError will be raised. Also, after calling the methods, the LabJack MUST be physically reset before the name takes effect.
