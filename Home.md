@@ -4,6 +4,8 @@ The Starburst LabJack Python Wrapper aims to provide an easy to use API for user
 ## Python Dependencies 
 The LJM Python Library found [here](http://labjack.com/support/ljm/examples/python) is the core third-party dependency of the Starburst LabJack Python Wrapper. The library is used to both read and write to the registers located on the LabJacks.
 
+The Python wrapper is also written Python 2 only. The wrapper and tests are incompatible with Python 3. 
+
 ## Project Supervision
 The Starburst LabJack Python Wrapper project is supervised under:
 
